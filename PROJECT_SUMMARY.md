@@ -312,7 +312,7 @@ A unified platform that provides:
 - Testing
 - Documentation
 
-## 📞 Contact & Support
+## 📞 Contact & Support : soklin1220lin@gmail.com
 
 For questions or issues:
 - Check documentation files
@@ -335,5 +335,5 @@ The **Housing & Rent Analyzer** successfully addresses the challenges in the ren
 
 ---
 
-**Built with ❤️ by Group 05**  
-*Thoeun Soklin • Sov Sakura • Chhom Sodanith • Chhiv Sivmeng*
+**Built with ❤️ **  
+*Thoeun Soklin*
